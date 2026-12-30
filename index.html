@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>致姐姐 · 元旦快乐</title>
+<style>
+:root{
+  --bg:#120d22;
+  --cream:#fdf6ec;
+  --gold:#f3d9a4;
+  --gold-deep:#b07a1e;
+  --red:#d9534f;
+  --pink:#e07a90;
+  --card:#fff8ee;
+  --ink:#3b2a24;
+  --muted:#c9b8d6;
+}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+html{scroll-behavior:smooth;}
+body{
+  position:relative;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(120,90,180,.28) 0%, transparent 45%),
+    radial-gradient(circle at 80% 20%, rgba(60,120,180,.22) 0%, transparent 40%),
+    radial-gradient(circle at 50% 0%, #1b1430 0%, #120d22 45%, #0a0714 100%);
+  color:var(--cream);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  line-height:1.75;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background-image:
+    radial-gradient(1.5px 1.5px at 20px 30px, #fff, transparent),
+    radial-gradient(1px 1px at 80px 120px, rgba(255,255,255,.8), transparent),
+    radial-gradient(1.5px 1.5px at 160px 60px, #fff, transparent),
+    radial-gradient(1px 1px at 240px 180px, rgba(255,255,255,.7), transparent),
+    radial-gradient(1.2px 1.2px at 300px 90px, #fff, transparent);
+  background-size:320px 220px;
+  opacity:.55;
+  animation:twinkle 4s ease-in-out infinite alternate;
+}
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background:
+    radial-gradient(2px 2px at 10% 20%, rgba(255,255,255,.9), transparent 60%),
+    radial-gradient(1.5px 1.5px at 70% 15%, rgba(255,255,255,.8), transparent 60%),
+    radial-gradient(2px 2px at 40% 70%, rgba(255,255,255,.7), transparent 60%),
+    radial-gradient(1.5px 1.5px at 85% 60%, rgba(255,255,255,.8), transparent 60%);
+  opacity:.5;
+  animation:twinkle 6s ease-in-out infinite alternate-reverse;
+}
+@keyframes twinkle{
+  0%{opacity:.35;}
+  100%{opacity:.75;}
+}
+
+.wrap{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:0 22px 100px;}
+section{padding:72px 0;position:relative;}
+h2{font-size:1.5rem;color:var(--gold);margin-bottom:8px;letter-spacing:.05em;}
+.sub{color:var(--muted);font-size:.9rem;margin-bottom:28px;}
+
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 22px;}
+.hero h1{font-size:1.9rem;line-height:1.5;color:var(--cream);font-weight:600;}
+.hero h1 span{color:var(--gold);}
+.hero p{color:var(--muted);margin:18px 0 36px;font-size:.95rem;}
+.btn{
+  display:inline-block;padding:14px 36px;border-radius:999px;
+  background:linear-gradient(135deg,var(--red),#e05a4a);
+  color:#fff;border:none;font-size:1rem;cursor:pointer;
+  box-shadow:0 8px 24px rgba(192,57,43,.35);
+  transition:transform .2s;text-decoration:none;
+}
+.btn:active{transform:scale(.96);}
+.btn.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold);box-shadow:none;}
+
+.countdown{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.cd-item{
+  background:rgba(255,248,238,.94);
+  border:1px solid rgba(243,217,164,.4);
+  border-radius:14px;padding:14px 0;width:74px;text-align:center;
+  box-shadow:0 6px 18px rgba(0,0,0,.25);
+}
+.cd-num{font-size:1.6rem;color:var(--gold-deep);font-weight:700;font-variant-numeric:tabular-nums;}
+.cd-label{font-size:.7rem;color:#7a6a5e;margin-top:2px;}
+.cd-done{font-size:1.15rem;color:var(--gold);text-align:center;padding:18px;}
+
+.timeline{position:relative;padding-left:8px;}
+.tl-item{margin-bottom:44px;position:relative;}
+.tl-date{font-size:.8rem;color:var(--gold);letter-spacing:.08em;margin-bottom:10px;}
+.polaroid{
+  background:#fff;padding:9px 9px 38px;border-radius:3px;
+  box-shadow:0 10px 28px rgba(0,0,0,.5);max-width:78%;
+  transform:rotate(-1.5deg);transition:transform .3s;
+}
+.tl-item:nth-child(even) .polaroid{transform:rotate(1.5deg);margin-left:auto;}
+.polaroid:active{transform:rotate(0) scale(1.02);}
+.polaroid .photo{
+  width:100%;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;
+  color:#b08a70;font-size:.85rem;border-radius:2px;
+  background:linear-gradient(135deg,#ffe9d8,#ffd9c4);overflow:hidden;
+}
+.polaroid .cap{
+  color:#5a4234;font-size:.85rem;text-align:center;padding:10px 6px 0;
+  font-family:"Kaiti SC","STKaiti",cursive;
+}
+.tl-title{font-size:1.05rem;margin:12px 0 6px;color:var(--cream);}
+
+.quiz-q{
+  background:rgba(255,248,238,.95);color:var(--ink);
+  border-radius:14px;padding:18px;margin-bottom:16px;
+  border:1px solid rgba(243,217,164,.35);
+  box-shadow:0 6px 18px rgba(0,0,0,.2);
+}
+.quiz-q h3{font-size:1rem;margin-bottom:12px;font-weight:500;}
+.opt{
+  display:block;width:100%;text-align:left;padding:11px 14px;margin-bottom:8px;
+  border-radius:10px;background:#fdf1e3;color:var(--ink);
+  border:1px solid rgba(176,122,30,.15);font-size:.92rem;cursor:pointer;transition:.2s;
+}
+.opt:active{transform:scale(.98);}
+.opt.correct{background:#e7f6ea;border-color:#4a9d6a;color:#256b3f;}
+.opt.wrong{background:#fdeaea;border-color:#d9534f;color:#a33;}
+.opt:disabled{cursor:default;opacity:.9;}
+.quiz-result{text-align:center;color:var(--gold);margin-top:8px;font-size:.95rem;}
+
+.wish-block{margin-bottom:26px;}
+.wish-label{font-size:.85rem;color:var(--gold);letter-spacing:.08em;margin-bottom:10px;}
+.wish-list{list-style:none;margin-bottom:8px;}
+.wish-list li{
+  padding:12px 0;border-bottom:1px dashed rgba(243,217,164,.25);
+  font-size:.95rem;display:flex;gap:10px;color:var(--cream);
+}
+.wish-list li::before{content:"✦";color:var(--gold);}
+.wish-input{
+  width:100%;padding:12px 14px;margin-bottom:10px;
+  background:rgba(255,248,238,.95);border:1px solid rgba(243,217,164,.4);
+  border-radius:10px;color:var(--ink);font-size:.92rem;font-family:inherit;
+}
+.wish-input::placeholder{color:#b09a8e;}
+.wish-input:focus{outline:none;border-color:var(--gold-deep);}
+.wish-tip{font-size:.78rem;color:var(--muted);text-align:center;margin-top:10px;}
+
+.scratch-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.scratch-card{
+  position:relative;border-radius:12px;overflow:hidden;
+  background:rgba(255,248,238,.95);border:1px solid rgba(243,217,164,.35);
+  min-height:78px;display:flex;align-items:center;justify-content:center;
+  text-align:center;padding:12px;font-size:.88rem;color:var(--ink);
+  box-shadow:0 6px 18px rgba(0,0,0,.2);
+}
+.scratch-canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair;}
+
+.flip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+.flip-card{perspective:700px;aspect-ratio:3/4;cursor:pointer;}
+.flip-inner{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d;}
+.flip-card.flipped .flip-inner{transform:rotateY(180deg);}
+.flip-face{
+  position:absolute;inset:0;backface-visibility:hidden;border-radius:10px;
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  padding:6px;font-size:.78rem;border:1px solid rgba(243,217,164,.35);
+}
+.flip-front{background:linear-gradient(135deg,#ffe6d2,#ffd6c2);color:#b07a1e;font-size:1.2rem;}
+.flip-back{background:rgba(255,248,238,.96);color:var(--ink);transform:rotateY(180deg);}
+.flip-card.matched .flip-inner{transform:rotateY(180deg);}
+.flip-card.matched .flip-face{border-color:var(--gold);box-shadow:0 0 14px rgba(243,217,164,.35);}
+.flip-back{padding:0;overflow:hidden;}
+.flip-back img{display:block;width:100%;height:100%;object-fit:cover;border-radius:9px;}
+.match-msg{text-align:center;color:var(--gold);margin-top:18px;min-height:24px;font-size:.9rem;}
+.flip-done{text-align:center;color:var(--pink);margin-top:10px;font-size:.9rem;}
+
+.capsule-box{
+  background:rgba(255,248,238,.95);color:var(--ink);
+  border-radius:14px;padding:18px;
+  border:1px solid rgba(243,217,164,.35);
+  box-shadow:0 6px 18px rgba(0,0,0,.2);
+}
+.capsule-box textarea{
+  width:100%;min-height:100px;background:#fdf1e3;
+  border:1px solid rgba(176,122,30,.2);border-radius:10px;
+  padding:12px;color:var(--ink);font-size:.92rem;resize:vertical;font-family:inherit;
+}
+.capsule-card{
+  margin-top:18px;background:linear-gradient(135deg,#fff2df,#ffe8d6);
+  border:1px dashed var(--gold-deep);border-radius:12px;padding:20px;
+  text-align:center;display:none;
+}
+.capsule-card .date{font-size:.75rem;color:var(--gold-deep);margin-bottom:10px;letter-spacing:.08em;}
+.capsule-card .txt{font-size:.95rem;line-height:1.8;}
+.capsule-tip{font-size:.78rem;color:#8a766c;margin-top:10px;text-align:center;}
+
+.letter-box{
+  background:rgba(255,248,238,.96);color:var(--ink);
+  border-radius:14px;padding:24px;
+  border:1px solid rgba(243,217,164,.35);
+  box-shadow:0 6px 18px rgba(0,0,0,.2);
+  position:relative;transition:filter .4s;
+}
+.letter-box.locked{filter:blur(6px);user-select:none;pointer-events:none;}
+.lock-tip{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  text-align:center;color:var(--gold);font-size:.9rem;
+  background:rgba(18,12,28,.6);border-radius:14px;padding:20px;
+}
+.letter-box.unlocked + .lock-tip{display:none;}
+.letter-box p{margin-bottom:14px;font-size:.95rem;line-height:1.9;color:var(--ink);}
+.letter-sign{
+  text-align:right;color:var(--gold-deep);
+  font-family:"Kaiti SC","STKaiti",cursive;font-size:1.05rem;margin-top:20px;
+}
+
+.final-box{
+  position:relative;background:rgba(255,248,238,.96);
+  border-radius:14px;padding:24px;color:var(--ink);
+  border:1px solid rgba(243,217,164,.35);
+  box-shadow:0 6px 18px rgba(0,0,0,.2);
+  transition:filter .4s;
+}
+.final-box.locked .final-content{filter:blur(6px);user-select:none;pointer-events:none;}
+.final-lock{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  text-align:center;color:var(--gold);font-size:.9rem;
+  background:rgba(18,12,28,.6);border-radius:14px;padding:20px;
+  z-index:2;
+}
+.final-box.unlocked .final-lock{display:none;}
+.final-content{text-align:center;}
+.final-content p{margin-bottom:16px;font-size:.95rem;line-height:1.9;}
+
+.heart{
+  position:absolute;font-size:1.2rem;cursor:pointer;
+  width:34px;height:34px;display:flex;align-items:center;justify-content:center;
+  border-radius:50%;background:rgba(255,248,238,.95);
+  box-shadow:0 4px 12px rgba(0,0,0,.35);
+  color:#d9534f;z-index:50;user-select:none;
+  transition:transform .2s,opacity .3s;
+}
+.heart:active{transform:scale(1.3);}
+.heart.collected{opacity:0;transform:scale(0);pointer-events:none;}
+.heart-bar{
+  position:fixed;top:14px;right:14px;
+  background:rgba(18,12,28,.75);border:1px solid rgba(243,217,164,.35);
+  border-radius:999px;padding:6px 14px;font-size:.8rem;color:var(--gold);
+  z-index:100;backdrop-filter:blur(6px);
+}
+
+#fw{position:fixed;inset:0;z-index:999;pointer-events:none;background:transparent;transition:background .35s;}
+#fw.active{background:rgba(8,5,16,.55);}
+.fw-msg{
+  position:fixed;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  z-index:1000;
+  color:#fff;
+  font-size:1.2rem;
+  text-align:center;
+  pointer-events:none;
+  opacity:0;
+  transition:opacity .4s;
+  background:none;
+  padding:0 30px;
+  border-radius:0;
+  box-shadow:none;
+  text-shadow:0 0 18px rgba(243,217,164,.9), 0 0 36px rgba(243,217,164,.5);
+}
+.fw-msg.show{opacity:1;}
+.fw-trigger{
+  position:fixed;bottom:22px;left:50%;transform:translateX(-50%);
+  z-index:101;display:none;box-shadow:0 8px 24px rgba(192,57,43,.35);
+}
+.fw-trigger.show{display:inline-block;}
+
+.music-btn{
+  position:fixed;top:14px;left:14px;z-index:100;
+  background:rgba(18,12,28,.75);border:1px solid rgba(243,217,164,.35);
+  border-radius:999px;padding:6px 14px;color:var(--gold);font-size:.8rem;
+  cursor:pointer;backdrop-filter:blur(6px);
+}
+
+.footer{text-align:center;color:#8f82a8;font-size:.78rem;padding:40px 0 20px;position:relative;z-index:1;}
+
+@media (max-width: 768px){
+  body{
+    background:
+      radial-gradient(circle at 20% 10%, rgba(140,110,220,.35) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(80,150,220,.28) 0%, transparent 45%),
+      radial-gradient(circle at 50% 0%, #221a3d 0%, #15102a 45%, #0b0718 100%);
+  }
+  body::before{
+    background-image:
+      radial-gradient(2px 2px at 12px 18px, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 46px 70px, rgba(255,255,255,.95), transparent),
+      radial-gradient(2px 2px at 88px 34px, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 120px 96px, rgba(255,255,255,.85), transparent),
+      radial-gradient(2px 2px at 160px 52px, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 196px 128px, rgba(255,255,255,.9), transparent),
+      radial-gradient(2px 2px at 230px 20px, #fff, transparent),
+      radial-gradient(1.5px 1.5px at 270px 86px, rgba(255,255,255,.8), transparent),
+      radial-gradient(2px 2px at 300px 150px, #fff, transparent);
+    background-size:320px 200px;
+    opacity:.9;
+    animation:twinkle 3.5s ease-in-out infinite alternate;
+  }
+  body::after{
+    background:
+      radial-gradient(3px 3px at 10% 18%, rgba(255,255,255,1), transparent 60%),
+      radial-gradient(2.5px 2.5px at 72% 12%, rgba(255,255,255,.95), transparent 60%),
+      radial-gradient(3px 3px at 38% 66%, rgba(255,255,255,.9), transparent 60%),
+      radial-gradient(2.5px 2.5px at 86% 58%, rgba(255,255,255,.95), transparent 60%),
+      radial-gradient(2px 2px at 58% 82%, rgba(255,255,255,.85), transparent 60%),
+      radial-gradient(3px 3px at 22% 88%, rgba(255,255,255,.9), transparent 60%);
+    opacity:.95;
+    animation:twinkle 5s ease-in-out infinite alternate-reverse;
+  }
+  @keyframes twinkle{
+    0%{opacity:.55;}
+    100%{opacity:1;}
+  }
+}
+</style>
+</head>
+<body>
+
+<audio id="bgm" src="轨迹.mp3" loop preload="auto"></audio>
+
+<div class="heart-bar">❤ <span id="heartCount">0</span>/7</div>
+<button class="music-btn" id="musicBtn">♪ 音乐</button>
+<canvas id="fw"></canvas>
+<div class="fw-msg" id="fwMsg"></div>
+<button class="btn fw-trigger" id="fwTrigger">放一场烟花</button>
+
+<div class="wrap">
+
+  <section class="hero">
+    <h1>致我最喜欢的<br><span>姐姐</span><br>元旦快乐</h1>
+    <p>小狗有一份礼物，想在新年之前交给你</p>
+    <a href="#countdown" class="btn">打开我的元旦礼物</a>
+  </section>
+
+  <section id="countdown">
+    <h2>距离 2027</h2>
+    <p class="sub">还有一点点时间，但小狗已经等不及了</p>
+    <div class="countdown" id="cd">
+      <div class="cd-item"><div class="cd-num" id="cdD">0</div><div class="cd-label">天</div></div>
+      <div class="cd-item"><div class="cd-num" id="cdH">00</div><div class="cd-label">时</div></div>
+      <div class="cd-item"><div class="cd-num" id="cdM">00</div><div class="cd-label">分</div></div>
+      <div class="cd-item"><div class="cd-num" id="cdS">00</div><div class="cd-label">秒</div></div>
+    </div>
+    <div class="cd-done" id="cdDone" style="display:none"></div>
+  </section>
+
+  <section id="timeline">
+    <h2>我们的时间线</h2>
+    <p class="sub">每一张拍立得，都是一件小事</p>
+    <div class="timeline" id="timelineBox"></div>
+  </section>
+
+  <section id="quiz">
+    <h2>默契小测验</h2>
+    <p class="sub">答对 3 题，解锁情书</p>
+    <div id="quizBox"></div>
+    <div class="quiz-result" id="quizResult"></div>
+    <div style="text-align:center;margin-top:16px;">
+      <button class="btn ghost" id="quizRetry" style="display:none;">再试一次</button>
+      <button class="btn ghost" id="quizSkip" style="display:none;margin-left:8px;">直接看情书</button>
+    </div>
+  </section>
+
+  <section id="wishes">
+    <h2>新年愿望清单</h2>
+    <p class="sub">小狗写了三个，剩下三个留给姐姐</p>
+
+    <div class="wish-block">
+      <div class="wish-label">小狗的愿望</div>
+      <ul class="wish-list" id="wishListMine"></ul>
+    </div>
+
+    <div class="wish-block">
+      <div class="wish-label">姐姐的愿望</div>
+      <div id="wishEdit">
+        <input class="wish-input" placeholder="姐姐想和小狗一起做的事 1">
+        <input class="wish-input" placeholder="姐姐想和小狗一起做的事 2">
+        <input class="wish-input" placeholder="姐姐想和小狗一起做的事 3">
+        <div style="text-align:center;margin-top:14px;">
+          <button class="btn ghost" id="wishSaveBtn">封存愿望</button>
+        </div>
+      </div>
+      <div id="wishSaved" style="display:none;">
+        <ul class="wish-list" id="wishListHers"></ul>
+        <div class="wish-tip">截图保存这张清单，明年一起打勾</div>
+        <div style="text-align:center;margin-top:10px;">
+          <button class="btn ghost" id="wishEditBtn">重新写</button>
+        </div>
+      </div>
+    </div>
+
+    <h3 style="color:var(--gold);font-size:1.05rem;margin:28px 0 14px;">刮刮卡</h3>
+    <div class="scratch-grid" id="scratchGrid"></div>
+  </section>
+
+  <section id="flip">
+    <h2>回忆翻牌</h2>
+    <p class="sub">翻两张，配对成功就解锁一句悄悄话</p>
+    <div class="flip-grid" id="flipGrid"></div>
+    <div class="match-msg" id="matchMsg"></div>
+    <div class="flip-done" id="flipDone"></div>
+  </section>
+
+  <section id="capsule">
+    <h2>时光胶囊</h2>
+    <p class="sub">写一句给一年后的我们</p>
+    <div class="capsule-box">
+      <textarea id="capsuleInput" placeholder="姐姐，一年后的我们……"></textarea>
+      <div style="text-align:center;margin-top:14px;">
+        <button class="btn ghost" id="capsuleBtn">封存</button>
+      </div>
+      <div class="capsule-card" id="capsuleCard">
+        <div class="date" id="capsuleDate"></div>
+        <div class="txt" id="capsuleTxt"></div>
+        <div class="capsule-tip">截图保存这张卡片，明年再打开</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="letter">
+    <h2>给姐姐的一封信</h2>
+    <p class="sub">答对 3 题后解锁</p>
+    <div class="letter-box locked" id="letterBox"></div>
+    <div class="lock-tip" id="lockTip">先去做完默契测验吧，答对 3 题就能打开</div>
+    <div style="text-align:center;margin-top:18px;">
+      <button class="btn ghost" id="readLetterBtn" style="display:none;">我读完了</button>
+    </div>
+  </section>
+
+  <section id="final">
+    <h2>年度报告</h2>
+    <p class="sub">读完信后解锁</p>
+    <div class="final-box locked" id="finalBox">
+      <div class="final-lock" id="finalLock">先把信读完，再解锁这份年度报告</div>
+      <div class="final-content" id="finalContent">
+        <p>姐姐，这是小狗的年度报告。</p>
+        <a class="btn" id="finalFileBtn" href="年度报告.pdf" target="_blank" rel="noopener">打开年度报告</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">小狗 · 2027 元旦</div>
+</div>
+
+<script>
+const DATA = {
+  target: '2027-01-01T00:00:00',
+
+  timeline: [
+    { date:'2026.05.05', title:'第一次出去玩', cap:'第一次出去玩，我们什么时候再出去玩？', img:'01.jpg' },
+    { date:'2026.05.08', title:'第一份礼物', cap:'第一份礼物，是我们的开始。', img:'02.jpg' },
+    { date:'2026.05.17', title:'你第一次来找我', cap:'那天你来找我，星星记了很久。', img:'03.jpg' },
+    { date:'2026.05.20', title:'第一个 520', cap:'第一个 520，送你不会枯萎的玫瑰。', img:'04.jpg' },
+    { date:'2026.05.27', title:'第一个你的生日', cap:'第一次陪姐姐过生日，是一个小小的只有我们知道的时刻。', img:'05.jpg' },
+    { date:'2026.06.01', title:'第一个儿童节', cap:'第一个儿童节，姐姐也还是小朋友。', img:'06.jpg' },
+    { date:'2026.06.21', title:'第一束花', cap:'第一束花，还要送姐姐很多很多花。', img:'07.jpg' },
+    { date:'2026.08.02', title:'第一次陪我过生日', cap:'谢谢你在我长大的一天让我可以继续做小朋友。', img:'12.jpg' },
+    { date:'2026.08.06', title:'第一次旅行', cap:'第一次旅行，半夜醒来就能抱到姐姐的日子。', img:'08.jpg' },
+    { date:'2026.09.26', title:'第一次坐你的车', cap:'第一次坐姐姐的车，车窗上的雨都是小小的烟花。', img:'09.jpg' },
+    { date:'2026.11.29', title:'第一次看你的公开课', cap:'第一次看姐姐的公开课，姐姐站在台上会发光。', img:'10.jpg' },
+    { date:'2026.12.25', title:'第一个圣诞节 & 第一次求婚', cap:'第一个圣诞节，也是小狗第一次求婚。以后每年圣诞都想和姐姐过。', img:'11.jpg' }
+  ],
+
+  quiz: [
+    {
+      q:'姐姐第一次点小狗唱歌是哪首？',
+      opts:['退后','Mine mine','开不了口','暗号'],
+      ans:2,
+      ok:'是《开不了口》。姐姐第一次点的，小狗一直记得。'
+    },
+    {
+      q:'以下哪个不是小狗的幸运色？',
+      opts:['蓝色','白色','黑色','绿色'],
+      ans:3,
+      ok:'绿色不是小狗的幸运色，是小恐龙的颜色。'
+    },
+    {
+      q:'小狗最喜欢的称呼是？',
+      opts:['小狗','小宝','宝宝','直接喊大名！'],
+      ans:1,
+      ok:'小宝。姐姐一叫小宝，小狗就特别听话。'
+    },
+    {
+      q:'小狗最喜欢的绿色小恐龙叫什么名字？',
+      opts:['布拉吉奥','乔古曼','迪波罗','布着急奥'],
+      ans:0,
+      ok:'布拉吉奥。姐姐连这个都记得，但是答不出的话，也要布着急奥。'
+    },
+    {
+      q:'姐姐生气时小狗应该？',
+      opts:['讲道理','装死','先认错再哄','转移话题'],
+      ans:-1,
+      allCorrect:true,
+      okMap:{
+        0:'讲道理也行，但小狗会先认错。',
+        1:'装死会被姐姐发现的。',
+        2:'先认错再哄，永远有效。',
+        3:'转移话题可以，但最后还是要哄。'
+      }
+    }
+  ],
+
+  wishes: [
+    '想一起看烟花',
+    '想一起去海边看日出日落',
+    '想有好多时间可以和姐姐在一起'
+  ],
+
+  scratch: [
+    '2027 第一杯奶茶',
+    '小狗不生气卡',
+    '撸撸小狗卡',
+    '小狗亲亲 100 下',
+    '唱情歌表白',
+    '一束鲜花'
+  ],
+
+  pairs: [
+    { aImg:'flip-01.jpg', aLabel:'', b:'世界上最好看的小夜灯', text:'世界上最好看的小夜灯，是姐姐送的。' },
+    { aImg:'flip-02.jpg', aLabel:'', b:'有人偷吃薯条！', text:'有人偷吃薯条，小狗都看见了。' },
+    { aImg:'flip-03.jpg', aLabel:'', b:'种花得邪恶向日葵', text:'种花得邪恶向日葵，姐姐种的最好看。' },
+    { aImg:'flip-04.jpg', aLabel:'', b:'心如止水', text:'心如止水，但看见姐姐就止不住。' }
+  ],
+
+  letter: [
+    '姐姐：',
+    '终于和你一起经历了完整的一年。这一年里，文字、照片、视频、录音，和我们的记忆，记录下了属于我们的春夏秋冬。我从来没有写过这么多信，虽然一年中的大部分时间都与你在一起，但好像还是有数不尽的话想要与你说。写下这段话之前，我又在重温给你写过的信，从小心翼翼的叠甲试探到直白的爱意，从幻想到一步步走向现实，这一年的时间倒是显得短暂了。',
+    '我最爱的人，祝你新年快乐。新年最大的愿望，是能与你有来年。'
+  ],
+  letterSign: '—— 小狗',
+
+  fireworksTexts: [
+    '新年快乐，姐姐',
+    '今年也请多指教',
+    '小狗会一直在',
+    '愿每一年都有姐姐',
+    '我爱你'
+  ]
+};
+
+const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+(function initCountdown(){
+  const target = new Date(DATA.target).getTime();
+  const cd = document.getElementById('cd');
+  const done = document.getElementById('cdDone');
+  let midnightFired = false;
+
+  function tick(){
+    const diff = target - Date.now();
+    if(diff <= 0){
+      cd.style.display = 'none';
+      done.style.display = 'block';
+      done.textContent = '新年快乐，姐姐。今年也请多指教。';
+      if(!midnightFired){
+        midnightFired = true;
+        playMidnightFireworks();
+      }
+      return;
+    }
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor(diff % 86400000 / 3600000);
+    const m = Math.floor(diff % 3600000 / 60000);
+    const s = Math.floor(diff % 60000 / 1000);
+    document.getElementById('cdD').textContent = d;
+    document.getElementById('cdH').textContent = String(h).padStart(2,'0');
+    document.getElementById('cdM').textContent = String(m).padStart(2,'0');
+    document.getElementById('cdS').textContent = String(s).padStart(2,'0');
+  }
+  tick();
+  setInterval(tick, 1000);
+})();
+
+function playMidnightFireworks(){
+  let i = 0;
+  const timer = setInterval(() => {
+    launchRandomFirework('新年快乐，姐姐');
+    i++;
+    if(i >= 8) clearInterval(timer);
+  }, 700);
+}
+
+(function initTimeline(){
+  const box = document.getElementById('timelineBox');
+  DATA.timeline.forEach(it => {
+    const div = document.createElement('div');
+    div.className = 'tl-item';
+    const photo = it.img
+      ? `<img src="${it.img}" style="width:100%;height:100%;object-fit:cover;" alt="">`
+      : '照片占位';
+    div.innerHTML = `
+      <div class="tl-date">${it.date}</div>
+      <div class="tl-title">${it.title}</div>
+      <div class="polaroid">
+        <div class="photo">${photo}</div>
+        <div class="cap">${it.cap}</div>
+      </div>`;
+    box.appendChild(div);
+  });
+})();
+
+let quizCorrect = 0;
+let quizAnswered = 0;
+
+function initQuiz(){
+  const box = document.getElementById('quizBox');
+  box.innerHTML = '';
+  quizCorrect = 0;
+  quizAnswered = 0;
+
+  const res = document.getElementById('quizResult');
+  res.textContent = '';
+  document.getElementById('quizRetry').style.display = 'none';
+  document.getElementById('quizSkip').style.display = 'none';
+
+  DATA.quiz.forEach((item, qi) => {
+    const q = document.createElement('div');
+    q.className = 'quiz-q';
+    const h = document.createElement('h3');
+    h.textContent = `${qi + 1}. ${item.q}`;
+    q.appendChild(h);
+
+    item.opts.forEach((opt, oi) => {
+      const b = document.createElement('button');
+      b.className = 'opt';
+      b.textContent = opt;
+      b.onclick = () => {
+        q.querySelectorAll('.opt').forEach(x => x.disabled = true);
+        quizAnswered++;
+
+        const isCorrect = item.allCorrect ? true : (oi === item.ans);
+
+        if(isCorrect){
+          b.classList.add('correct');
+          quizCorrect++;
+          const r = document.createElement('div');
+          r.style.cssText = 'color:#b07a1e;font-size:.85rem;margin-top:6px;';
+          r.textContent = item.allCorrect
+            ? (item.okMap && item.okMap[oi]) || item.ok
+            : item.ok;
+          q.appendChild(r);
+        } else {
+          b.classList.add('wrong');
+          q.querySelectorAll('.opt')[item.ans].classList.add('correct');
+        }
+        updateQuizResult();
+      };
+      q.appendChild(b);
+    });
+    box.appendChild(q);
+  });
+}
+
+function updateQuizResult(){
+  const res = document.getElementById('quizResult');
+  res.textContent = `已答对 ${quizCorrect} / ${DATA.quiz.length} 题`;
+
+  if(quizCorrect >= 3) unlockLetter();
+
+  if(quizCorrect === DATA.quiz.length){
+    res.textContent += ' · 全对！小狗偷偷给你放一朵烟花';
+    launchRandomFirework('姐姐真棒');
+  }
+
+  if(quizAnswered === DATA.quiz.length){
+    document.getElementById('quizRetry').style.display = 'inline-block';
+  }
+
+  if(quizAnswered === DATA.quiz.length && quizCorrect < 3){
+    res.textContent += ' · 没关系，姐姐可以再试一次';
+    document.getElementById('quizSkip').style.display = 'inline-block';
+  }
+}
+
+document.getElementById('quizRetry').onclick = () => {
+  initQuiz();
+  document.getElementById('quiz').scrollIntoView({ behavior:'smooth', block:'start' });
+};
+
+document.getElementById('quizSkip').onclick = () => {
+  unlockLetter();
+  document.getElementById('quizResult').textContent = '情书已解锁，姐姐慢慢看';
+  document.getElementById('quizRetry').style.display = 'none';
+  document.getElementById('quizSkip').style.display = 'none';
+  document.getElementById('letter').scrollIntoView({ behavior:'smooth', block:'start' });
+};
+
+initQuiz();
+
+function unlockLetter(){
+  const box = document.getElementById('letterBox');
+  if(box.classList.contains('unlocked')) return;
+  box.classList.remove('locked');
+  box.classList.add('unlocked');
+  document.getElementById('readLetterBtn').style.display = 'inline-block';
+}
+
+(function initLetter(){
+  const box = document.getElementById('letterBox');
+  DATA.letter.forEach(p => {
+    const el = document.createElement('p');
+    el.textContent = p;
+    box.appendChild(el);
+  });
+  const sign = document.createElement('div');
+  sign.className = 'letter-sign';
+  sign.textContent = DATA.letterSign;
+  box.appendChild(sign);
+})();
+
+document.getElementById('readLetterBtn').onclick = () => {
+  const box = document.getElementById('finalBox');
+  box.classList.remove('locked');
+  box.classList.add('unlocked');
+  document.getElementById('final').scrollIntoView({ behavior:'smooth', block:'start' });
+};
+
+(function initWishes(){
+  const mine = document.getElementById('wishListMine');
+  DATA.wishes.forEach(w => {
+    const li = document.createElement('li');
+    li.textContent = w;
+    mine.appendChild(li);
+  });
+
+  const KEY = 'xmas2027_wishes_hers';
+  const editBox = document.getElementById('wishEdit');
+  const savedBox = document.getElementById('wishSaved');
+  const hersList = document.getElementById('wishListHers');
+  const inputs = editBox.querySelectorAll('.wish-input');
+
+  function renderHers(list){
+    hersList.innerHTML = '';
+    list.forEach(w => {
+      const li = document.createElement('li');
+      li.textContent = w;
+      hersList.appendChild(li);
+    });
+  }
+
+  function load(){
+    try{
+      const raw = localStorage.getItem(KEY);
+      if(!raw) return null;
+      const arr = JSON.parse(raw);
+      return Array.isArray(arr) && arr.length ? arr : null;
+    }catch(e){ return null; }
+  }
+
+  function showSaved(list){
+    renderHers(list);
+    editBox.style.display = 'none';
+    savedBox.style.display = 'block';
+  }
+
+  function showEdit(list){
+    inputs.forEach((inp, i) => inp.value = (list && list[i]) || '');
+    editBox.style.display = 'block';
+    savedBox.style.display = 'none';
+  }
+
+  document.getElementById('wishSaveBtn').onclick = () => {
+    const list = Array.from(inputs).map(i => i.value.trim()).filter(Boolean);
+    if(list.length < 3){ alert('姐姐，三个愿望都要写哦'); return; }
+    localStorage.setItem(KEY, JSON.stringify(list.slice(0, 3)));
+    showSaved(list.slice(0, 3));
+  };
+
+  document.getElementById('wishEditBtn').onclick = () => {
+    showEdit(load());
+  };
+
+  const saved = load();
+  if(saved) showSaved(saved);
+  else showEdit(null);
+})();
+
+(function initScratch(){
+  const grid = document.getElementById('scratchGrid');
+  DATA.scratch.forEach(txt => {
+    const card = document.createElement('div');
+    card.className = 'scratch-card';
+    card.innerHTML = `<span>${txt}</span><canvas class="scratch-canvas"></canvas>`;
+    grid.appendChild(card);
+  });
+
+  requestAnimationFrame(() => {
+    document.querySelectorAll('.scratch-canvas').forEach(canvas => {
+      const rect = canvas.getBoundingClientRect();
+      if(rect.width === 0) return;
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      const ctx = canvas.getContext('2d');
+      ctx.scale(dpr, dpr);
+
+      const grad = ctx.createLinearGradient(0, 0, rect.width, rect.height);
+      grad.addColorStop(0, '#d4a96a');
+      grad.addColorStop(1, '#e8c07a');
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, rect.width, rect.height);
+
+      ctx.fillStyle = 'rgba(80,50,30,.7)';
+      ctx.font = '12px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('刮开', rect.width / 2, rect.height / 2 + 4);
+
+      let drawing = false;
+      function getPos(e){
+        const r = canvas.getBoundingClientRect();
+        const t = e.touches ? e.touches[0] : e;
+        return { x: t.clientX - r.left, y: t.clientY - r.top };
+      }
+      function scratch(e){
+        if(!drawing) return;
+        e.preventDefault();
+        const p = getPos(e);
+        ctx.globalCompositeOperation = 'destination-out';
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, 18, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      canvas.addEventListener('pointerdown', e => { drawing = true; scratch(e); });
+      canvas.addEventListener('pointermove', scratch);
+      canvas.addEventListener('pointerup', () => drawing = false);
+      canvas.addEventListener('pointerleave', () => drawing = false);
+    });
+  });
+})();
+
+(function initFlip(){
+  const grid = document.getElementById('flipGrid');
+  const cards = [];
+  DATA.pairs.forEach((p, i) => {
+    cards.push({ pairId: i, type:'img', img: p.aImg, label: p.aLabel || '' });
+    cards.push({ pairId: i, type:'text', label: p.b });
+  });
+  cards.sort(() => Math.random() - 0.5);
+
+  let firstCard = null, secondCard = null, lockBoard = false, matchedPairs = 0;
+
+  cards.forEach(c => {
+    const card = document.createElement('div');
+    card.className = 'flip-card';
+    card.dataset.pairId = c.pairId;
+    const backContent = c.type === 'img'
+      ? `<img src="${c.img}" alt="">`
+      : c.label;
+    card.innerHTML = `
+      <div class="flip-inner">
+        <div class="flip-face flip-front">❤</div>
+        <div class="flip-face flip-back">${backContent}</div>
+      </div>`;
+    card.onclick = () => handleFlip(card);
+    grid.appendChild(card);
+  });
+
+  function handleFlip(card){
+    if(lockBoard) return;
+    if(card.classList.contains('flipped') || card.classList.contains('matched')) return;
+    card.classList.add('flipped');
+
+    if(!firstCard){ firstCard = card; return; }
+    secondCard = card;
+    lockBoard = true;
+
+    if(firstCard.dataset.pairId === secondCard.dataset.pairId){
+      setTimeout(() => {
+        firstCard.classList.add('matched');
+        secondCard.classList.add('matched');
+        const pid = firstCard.dataset.pairId;
+        document.getElementById('matchMsg').textContent = DATA.pairs[pid].text;
+        matchedPairs++;
+        if(matchedPairs === DATA.pairs.length){
+          document.getElementById('flipDone').textContent = '全部配对成功 · 姐姐记得我们所有的小事';
+        }
+        resetBoard();
+      }, 500);
+    } else {
+      setTimeout(() => {
+        firstCard.classList.remove('flipped');
+        secondCard.classList.remove('flipped');
+        resetBoard();
+      }, 900);
+    }
+  }
+
+  function resetBoard(){
+    firstCard = null;
+    secondCard = null;
+    lockBoard = false;
+  }
+})();
+
+(function initCapsule(){
+  const btn = document.getElementById('capsuleBtn');
+  btn.onclick = () => {
+    const val = document.getElementById('capsuleInput').value.trim();
+    if(!val){ alert('先写一句话吧'); return; }
+    const card = document.getElementById('capsuleCard');
+    document.getElementById('capsuleDate').textContent =
+      '封存于 ' + new Date().toLocaleDateString('zh-CN') + ' · 2027 元旦';
+    document.getElementById('capsuleTxt').textContent = val;
+    card.style.display = 'block';
+    card.scrollIntoView({ behavior:'smooth', block:'center' });
+  };
+})();
+
+let heartsCollected = 0;
+(function initHearts(){
+  const countEl = document.getElementById('heartCount');
+  const positions = [
+    { top:'10%', left:'6%' },
+    { top:'20%', left:'90%' },
+    { top:'34%', left:'4%' },
+    { top:'48%', left:'92%' },
+    { top:'62%', left:'8%' },
+    { top:'78%', left:'88%' },
+    { top:'90%', left:'48%' }
+  ];
+  positions.forEach(pos => {
+    const h = document.createElement('div');
+    h.className = 'heart';
+    h.textContent = '❤';
+    h.style.top = pos.top;
+    h.style.left = pos.left;
+    h.onclick = () => {
+      if(h.classList.contains('collected')) return;
+      h.classList.add('collected');
+      heartsCollected++;
+      countEl.textContent = heartsCollected;
+      if(heartsCollected >= 7){
+        document.getElementById('fwTrigger').classList.add('show');
+      }
+    };
+    document.body.appendChild(h);
+  });
+})();
+
+const fwCanvas = document.getElementById('fw');
+const fwCtx = fwCanvas.getContext('2d');
+let fwParticles = [];
+
+function resizeFw(){
+  fwCanvas.width = window.innerWidth * dpr;
+  fwCanvas.height = window.innerHeight * dpr;
+  fwCanvas.style.width = window.innerWidth + 'px';
+  fwCanvas.style.height = window.innerHeight + 'px';
+  fwCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+resizeFw();
+window.addEventListener('resize', resizeFw);
+
+function launchFirework(x, y){
+  fwCanvas.classList.add('active');
+  const colors = ['#e8c07a','#f3a6b8','#e05a4a','#fdf6ec','#ffb347'];
+  for(let i = 0; i < 70; i++){
+    const angle = Math.random() * Math.PI * 2;
+    const speed = Math.random() * 5 + 1.5;
+    fwParticles.push({
+      x, y,
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed,
+      life: 1,
+      decay: 0.012 + Math.random() * 0.01,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      size: Math.random() * 2 + 1
+    });
+  }
+}
+
+function animateFw(){
+  fwCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+  fwCtx.globalCompositeOperation = 'lighter';
+  fwParticles.forEach(p => {
+    p.x += p.vx;
+    p.y += p.vy;
+    p.vy += 0.06;
+    p.vx *= 0.99;
+    p.life -= p.decay;
+    fwCtx.globalAlpha = Math.max(p.life, 0);
+    fwCtx.fillStyle = p.color;
+    fwCtx.beginPath();
+    fwCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+    fwCtx.fill();
+  });
+  fwCtx.globalAlpha = 1;
+  fwParticles = fwParticles.filter(p => p.life > 0);
+
+  if(fwParticles.length === 0 && fwCanvas.classList.contains('active')){
+    fwCanvas.classList.remove('active');
+  }
+  requestAnimationFrame(animateFw);
+}
+animateFw();
+
+function showFwMsg(fixedText){
+  const msg = document.getElementById('fwMsg');
+  msg.textContent = fixedText || DATA.fireworksTexts[Math.floor(Math.random() * DATA.fireworksTexts.length)];
+  msg.classList.add('show');
+  setTimeout(() => msg.classList.remove('show'), 2200);
+}
+
+function launchRandomFirework(fixedText){
+  const x = window.innerWidth * (0.2 + Math.random() * 0.6);
+  const y = window.innerHeight * (0.2 + Math.random() * 0.4);
+  launchFirework(x, y);
+  showFwMsg(fixedText);
+}
+
+document.getElementById('fwTrigger').onclick = () => {
+  let i = 0;
+  const timer = setInterval(() => {
+    launchRandomFirework();
+    i++;
+    if(i >= 5) clearInterval(timer);
+  }, 600);
+};
+
+(function initBgm(){
+  const audio = document.getElementById('bgm');
+  const btn = document.getElementById('musicBtn');
+  let playing = false;
+
+  btn.onclick = () => {
+    if(playing){
+      audio.pause();
+      playing = false;
+      btn.textContent = '♪ 音乐';
+    } else {
+      audio.play().then(() => {
+        playing = true;
+        btn.textContent = '❚❚ 暂停';
+      }).catch(() => {
+        alert('音乐播放失败：请确认 轨迹.mp3 和 index.html 在同一目录');
+      });
+    }
+  };
+
+  audio.addEventListener('ended', () => {
+    playing = false;
+    btn.textContent = '♪ 音乐';
+  });
+})();
+</script>
+</body>
+</html>
